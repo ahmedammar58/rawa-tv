@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=1920, height=1080, user-scalable=no"/>
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge"/>
+  <title>ابو عمر</title>
+  <link rel="icon" type="image/png" href="icon.png"/>
+  <!-- Samsung WebAPI library ($WEBAPIS is resolved by Tizen at runtime) -->
+  <script type="text/javascript" src="$WEBAPIS/webapis/webapis.js"></script>
+  <!-- CSS: tokens first, then base, layout, components, screens -->
+  <link rel="stylesheet" href="css/tokens.css"/>
+  <link rel="stylesheet" href="css/base.css"/>
+  <link rel="stylesheet" href="css/layout.css"/>
+  <link rel="stylesheet" href="css/components.css"/>
+  <link rel="stylesheet" href="css/screens.css"/>
+</head>
+<body>
+  <!-- Startup intro: the Abu Omar wordmark in Aref Ruqaa. app.js fades it
+       out shortly after boot, while the first channel starts underneath. -->
+  <div id="splash" class="splash" role="img" aria-label="ابو عمر">
+    <div class="splash__word">ابو عمر</div>
+  </div>
+
+  <!-- App shell: sidebar, main content, player area, overlay layer -->
+  <div id="app" class="app-shell">
+    <!-- Sidebar navigation (always visible, right side in RTL) -->
+    <aside id="sidebar" class="sidebar" role="navigation" aria-label="التنقل الرئيسي"></aside>
+
+    <!-- Main content area: screens render here -->
+    <main id="screen-container" class="screen-container" role="main"></main>
+
+    <!-- Player area: driven by services/player.js (AVPlay) on the TV and by
+         services/browser-player.js (HTML5 video + hls.js) in a desktop browser -->
+    <section id="player-container" class="player-container" aria-live="polite" hidden>
+      <div id="player-video" class="player-video">
+        <!-- AVPlay owns this native video surface. Its position and size are
+             kept in sync with setDisplayRect() by services/player.js. -->
+        <object id="av-player" class="av-player" type="application/avplayer" tabindex="-1"></object>
+      </div>
+      <div id="player-message" class="player-message" role="alert" hidden>
+        <p id="player-message-text" class="player-message__text"></p>
+        <p id="player-message-hint" class="player-message__hint" hidden></p>
+      </div>
+      <div id="player-overlay" class="player-overlay" role="region" aria-label="معلومات القناة"></div>
+    </section>
+
+    <!-- Overlay layer: dialogs, toasts, loader, on-screen keyboard -->
+    <div id="overlay-layer" class="overlay-layer" role="region" aria-label="الطبقات العائمة">
+      <div id="loader" class="loader" role="status" aria-live="assertive" hidden>
+        <div class="loader-spinner"></div>
+        <p id="loader-text" class="loader-text">جاري التحميل…</p>
+        <!-- Determinate progress for chunked playlist parsing (Phase 4) -->
+        <div id="loader-progress" class="loader__progress" hidden>
+          <div id="loader-progress-bar" class="loader__progress-bar"></div>
+        </div>
+      </div>
+      <div id="toast-container" class="toast-container" aria-live="polite"></div>
+      <div id="dialog-container" class="dialog-container" role="dialog" aria-modal="true" hidden></div>
+      <div id="keyboard-container" class="keyboard-container" role="dialog" aria-modal="true" hidden></div>
+    </div>
+  </div>
+
+  <!--
+    Script order matters:
+      core -> i18n -> services -> components -> screens (they register with
+      the router) -> app entry (boots everything).
+
+    Services come after i18n because they show translated errors, and before
+    the screens because the screens call the playlist service.
+  -->
+  <script src="js/core/events.js"></script>
+  <script src="js/core/dom.js"></script>
+  <script src="js/core/state.js"></script>
+  <script src="js/core/focus-manager.js"></script>
+  <script src="js/core/remote-keys.js"></script>
+  <script src="js/core/router.js"></script>
+
+  <script src="js/i18n/ar.js"></script>
+
+  <!-- Bundled IPTV-master playlist: makes a fresh install start with channels -->
+  <script src="js/data/builtin-playlist.js"></script>
+
+  <script src="js/services/logger.js"></script>
+  <script src="js/services/storage.js"></script>
+  <script src="js/services/network.js"></script>
+  <script src="js/services/m3u-parser.js"></script>
+  <script src="js/services/playlist-service.js"></script>
+  <script src="js/services/player.js"></script>
+  <!-- Desktop-browser fallback: replaces RAWA.player with an HTML5 <video> +
+       hls.js implementation only when AVPlay is unavailable. No-op on Tizen. -->
+  <script src="js/services/browser-player.js"></script>
+
+  <script src="js/components/toast.js"></script>
+  <script src="js/components/loader.js"></script>
+  <script src="js/components/sidebar.js"></script>
+  <script src="js/components/dialog.js"></script>
+  <script src="js/components/channel-list.js"></script>
+  <script src="js/components/category-list.js"></script>
+  <script src="js/components/on-screen-keyboard.js"></script>
+  <script src="js/components/player-overlay.js"></script>
+  <script src="js/components/channel-browser.js"></script>
+
+  <script src="js/screens/home.js"></script>
+  <script src="js/screens/live-tv.js"></script>
+  <script src="js/screens/favorites.js"></script>
+  <script src="js/screens/recent.js"></script>
+  <script src="js/screens/playlists.js"></script>
+  <script src="js/screens/search.js"></script>
+  <script src="js/screens/settings.js"></script>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

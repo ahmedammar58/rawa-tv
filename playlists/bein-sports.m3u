@@ -1,0 +1,37 @@
+#EXTM3U
+# RAWA TV — beIN Sports
+# 15 beIN Sports HLS channels, grouped under "beIN Sports".
+# Source: the public IPTV-org stream index (streams.json, checked 2026-12-16).
+# These are third-party streams: they can change, move or be geo-restricted.
+# Make sure you have the right to watch them in your region.
+
+#EXTINF:-1 tvg-id="beINSports.qa" tvg-name="beIN Sports" tvg-logo="https://i.imgur.com/RLrMBlm.png" tvg-chno="1" tvg-country="QA" group-title="beIN Sports",beIN Sports
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports1.qa" tvg-name="beIN Sports 1" tvg-logo="https://i.imgur.com/Vtk2cGI.png" tvg-chno="2" tvg-country="QA" group-title="beIN Sports",beIN Sports 1
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports2.qa" tvg-name="beIN Sports 2" tvg-logo="https://i.imgur.com/vUJZSvs.png" tvg-chno="3" tvg-country="QA" group-title="beIN Sports",beIN Sports 2
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports3.qa" tvg-name="beIN Sports 3" tvg-logo="https://i.imgur.com/UYSMao3.png" tvg-chno="4" tvg-country="QA" group-title="beIN Sports",beIN Sports 3
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports4.qa" tvg-name="beIN Sports 4" tvg-logo="https://i.imgur.com/vwAgJNi.png" tvg-chno="5" tvg-country="QA" group-title="beIN Sports",beIN Sports 4
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports5.qa" tvg-name="beIN Sports 5" tvg-logo="https://i.imgur.com/2Rha5aY.png" tvg-chno="6" tvg-country="QA" group-title="beIN Sports",beIN Sports 5
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports6.qa" tvg-name="beIN Sports 6" tvg-logo="https://i.imgur.com/0wBdLYb.png" tvg-chno="7" tvg-country="QA" group-title="beIN Sports",beIN Sports 6
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports7.qa" tvg-name="beIN Sports 7" tvg-logo="https://i.imgur.com/iODFwZi.png" tvg-chno="8" tvg-country="QA" group-title="beIN Sports",beIN Sports 7
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports8.qa" tvg-name="beIN Sports 8" tvg-logo="https://i.imgur.com/CaFEyVn.png" tvg-chno="9" tvg-country="QA" group-title="beIN Sports",beIN Sports 8
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports9.qa" tvg-name="beIN Sports 9" tvg-logo="https://assets.bein.com/mena/sites/3/2023/09/logos-_beINSPORTS9.png" tvg-chno="10" tvg-country="QA" group-title="beIN Sports",beIN Sports 9
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsNews.qa" tvg-name="beIN Sports News" tvg-logo="https://i.imgur.com/ZNjQzR5.png" tvg-chno="11" tvg-country="QA" group-title="beIN Sports",beIN Sports News
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsEnglish1.qa" tvg-name="beIN Sports English 1" tvg-logo="https://i.imgur.com/uqVwDrB.png" tvg-chno="12" tvg-country="QA" group-title="beIN Sports",beIN Sports English 1
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsFrench1.qa" tvg-name="beIN Sports 1 France" tvg-logo="https://i.imgur.com/tXqMkzA.png" tvg-chno="13" tvg-country="FR" group-title="beIN Sports",beIN Sports 1 France
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsXtra1.qa" tvg-name="beIN Sports Xtra 1" tvg-logo="https://i.imgur.com/O9lTxQA.png" tvg-chno="14" tvg-country="QA" group-title="beIN Sports",beIN Sports Xtra 1
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsXtra2.qa" tvg-name="beIN Sports Xtra 2" tvg-logo="https://i.imgur.com/08Y2CW1.png" tvg-chno="15" tvg-country="QA" group-title="beIN Sports",beIN Sports Xtra 2
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8

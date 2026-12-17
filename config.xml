@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  RAWA TV — Samsung Tizen TV widget manifest.
+  Only privileges the app actually uses are declared: network access for
+  playlists/streams, the TV input device API for remote keys, and AVPlay for
+  playback. localStorage is used for persistence (no filesystem privilege).
+-->
+<widget xmlns="http://www.w3.org/ns/widgets"
+        xmlns:tizen="http://tizen.org/ns/widgets"
+        id="http://rawa.tv/rawatv"
+        version="1.0.0"
+        viewmodes="fullscreen">
+  <tizen:application id="rawa.tv.rawatv" package="rawa.tv" required_version="4.0"/>
+  <tizen:profile name="tv-samsung"/>
+  <tizen:privilege name="http://tizen.org/privilege/internet"/>
+  <tizen:privilege name="http://tizen.org/privilege/tv.inputdevice"/>
+  <tizen:privilege name="http://tizen.org/privilege/avplay"/>
+  <icon src="icon.png"/>
+  <name>ابو عمر</name>
+  <access origin="*"/>
+  <tizen:setting screen-orientation="landscape" context-menu="disable"
+                 background-support="disable" encryption="disable"/>
+  <content src="index.html"/>
+</widget>
